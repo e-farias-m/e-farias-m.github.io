@@ -89,10 +89,9 @@ a { color: var(--accent-2); }
   min-height: 64px;
 }
 
-.brand {
-  font-weight: 700;
-  font-size: 1.1rem;
-  letter-spacing: 0.02em;
+.brand-logo {
+  height: 40px;
+  width: auto;
 }
 
 .controls {
