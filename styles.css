@@ -199,12 +199,7 @@ h2 {
   object-position: left center;
 }
 
-.logo-pauta {
-  height: 64px;
-  padding: 8px 12px;
-  border-radius: 12px;
-  background: #FFFDF9;
-}
+
 
 .logo-dark { display: none; }
 
