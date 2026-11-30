@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preludio · Learn your instrument, one note at a time</title>
+  <meta name="description" content="Preludio apps for learning your instrument one note at a time: Preludio Band, Strings, Recorder, Ukulele, and Pauta. Free for now." />
+  <meta name="theme-color" content="#F5F1EB" />
+  <link rel="icon" href="assets/preludio-band-icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('preludioSiteTheme'); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#apps" data-i18n="skip">Skip to apps</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="brand">Preludio</span>
+      <div class="controls">
+        <label class="visually-hidden" for="lang-select" data-i18n="languageLabel">Language</label>
+        <select id="lang-select" class="lang-select">
+          <option value="en">English</option>
+          <option value="fr">Français (Canada)</option>
+          <option value="pt">Português (Brasil)</option>
+        </select>
+        <button type="button" class="theme-toggle" id="theme-toggle"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="badge" data-i18n="badge">Free for now · Feedback welcome</p>
+      <h1 data-i18n="heroTitle">The Preludio family</h1>
+      <p class="lead" data-i18n="heroLead">First notes, first sounds. Friendly apps for learning your instrument, one note at a time.</p>
+    </section>
+
+    <section class="wrap" id="apps" aria-labelledby="apps-heading">
+      <h2 id="apps-heading" data-i18n="appsHeading">Our apps</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="card-logo">
+            <img class="logo logo-light" src="assets/preludio-band-logo.svg" alt="" />
+            <img class="logo logo-dark" src="assets/preludio-band-logo-dark.svg" alt="" />
+          </div>
+          <h3>Preludio Band</h3>
+          <p data-i18n="bandDesc">First notes on your band instrument: fingerings, notes and your first sounds. Twelve instruments, from trumpet to snare drum.</p>
+          <a class="btn" href="https://e-farias-m.github.io/preludio-band/" data-i18n="open">Open app</a>
+        </article>
+
+        <article class="card">
+          <div class="card-logo">
+            <img class="logo logo-light" src="assets/preludio-strings-logo.svg" alt="" />
+            <img class="logo logo-dark" src="assets/preludio-strings-logo-dark.svg" alt="" />
+          </div>
+          <h3>Preludio Strings</h3>
+          <p data-i18n="stringsDesc">First notes on violin, viola and cello: fingerings, ear training and your first sounds.</p>
+          <a class="btn" href="https://e-farias-m.github.io/preludio-strings/" data-i18n="open">Open app</a>
+        </article>
+
+        <article class="card">
+          <div class="card-logo">
+            <img class="logo logo-light" src="assets/preludio-recorder-logo.svg" alt="" />
+            <img class="logo logo-dark" src="assets/preludio-recorder-logo-dark.svg" alt="" />
+          </div>
+          <h3>Preludio Recorder</h3>
+          <p data-i18n="recorderDesc">First notes on the recorder: soprano, alto, tenor and bass recorders, with fingerings and your first songs.</p>
+          <a class="btn" href="https://e-farias-m.github.io/preludio-recorder/" data-i18n="open">Open app</a>
+        </article>
+
+        <article class="card">
+          <div class="card-logo">
+            <img class="logo logo-light" src="assets/preludio-ukulele-logo.svg" alt="" />
+            <img class="logo logo-dark" src="assets/preludio-ukulele-logo-dark.svg" alt="" />
+          </div>
+          <h3>Preludio Ukulele</h3>
+          <p data-i18n="ukuleleDesc">First chords on the ukulele: chord shapes, fingerings and your first songs.</p>
+          <a class="btn" href="https://e-farias-m.github.io/preludio-ukulele/" data-i18n="open">Open app</a>
+        </article>
+
+        <article class="card">
+          <div class="card-logo">
+            <img class="logo logo-light logo-pauta" src="assets/pauta-logo.png" alt="" />
+            <img class="logo logo-dark logo-pauta" src="assets/pauta-logo.png" alt="" />
+          </div>
+          <h3>Pauta</h3>
+          <p data-i18n="pautaDesc">A simple score editor for beginning students and teachers. Export your scores to the Preludio apps.</p>
+          <a class="btn" href="https://e-farias-m.github.io/pauta/" data-i18n="open">Open app</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="free-heading">
+      <div class="free">
+        <h2 id="free-heading" data-i18n="freeHeading">Free for now</h2>
+        <p data-i18n="freeText">Free for now, and feedback is welcome. We want to make these apps as good as they can be before we sell them.</p>
+      </div>
+    </section>
+
+    <section class="wrap contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" data-i18n="contactHeading">Contact</h2>
+      <p><span data-i18n="contactText">Send feedback or questions to</span> <a href="mailto:farias@ik.me">farias@ik.me</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p data-i18n="footer">© 2026 Eduardo de Farias Machado. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

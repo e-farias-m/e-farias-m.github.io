@@ -1,0 +1,256 @@
+:root {
+  --bg: #F5F1EB;
+  --surface: #FFFDF9;
+  --card: #FFFFFF;
+  --text: #2D3748;
+  --muted: #5A6678;
+  --border: #E2D9CC;
+  --accent: #B04A12;
+  --accent-2: #5A44D0;
+  --on-accent: #FFFFFF;
+  --shadow: 0 4px 24px rgba(45, 55, 72, 0.08);
+  --r-md: 16px;
+  --r-lg: 24px;
+}
+
+[data-theme="dark"] {
+  --bg: #0E0D1C;
+  --surface: #161530;
+  --card: #1C1B3E;
+  --text: #F0EBE8;
+  --muted: #8986A8;
+  --border: #2C2B62;
+  --accent: #F8B43C;
+  --accent-2: #8B7BFF;
+  --on-accent: #0E0D1C;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+
+a { color: var(--accent-2); }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 8px 14px;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.skip-link:focus { top: 12px; }
+
+.topbar {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-select {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.theme-toggle {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.hero {
+  padding-top: 72px;
+  padding-bottom: 24px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0 0 20px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--muted);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 56px 0 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.card h3 {
+  margin: 20px 0 8px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 0 0 20px;
+  color: var(--muted);
+  flex: 1;
+}
+
+.card-logo {
+  height: 96px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 96px;
+  width: auto;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.logo-pauta {
+  height: 64px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #FFFDF9;
+}
+
+.logo-dark { display: none; }
+
+[data-theme="dark"] .logo-light { display: none; }
+[data-theme="dark"] .logo-dark { display: block; }
+
+.btn {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn:hover { filter: brightness(1.08); }
+
+.free {
+  margin-top: 56px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+}
+
+.free h2 { margin-top: 0; }
+
+.free p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 720px;
+}
+
+.contact p {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.footer {
+  margin-top: 64px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer p { margin: 0; }
