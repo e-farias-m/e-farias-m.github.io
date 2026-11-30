@@ -108,7 +108,26 @@
 
     <section class="wrap contact" aria-labelledby="contact-heading">
       <h2 id="contact-heading" data-i18n="contactHeading">Contact</h2>
-      <p><span data-i18n="contactText">Send feedback or questions to</span> <a href="mailto:farias@ik.me">farias@ik.me</a></p>
+      <p class="contact-text" data-i18n="contactText">Send feedback or questions.</p>
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="7ee31406-5784-4d41-a4fb-ab3cef87a9d8" />
+        <input type="hidden" name="subject" value="New message from the Preludio website" />
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+        <label class="field">
+          <span data-i18n="formName">Name</span>
+          <input type="text" name="name" required autocomplete="name" />
+        </label>
+        <label class="field">
+          <span data-i18n="formEmail">Email</span>
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label class="field">
+          <span data-i18n="formMessage">Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn" id="contact-submit" data-i18n="formSend">Send message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </section>
   </main>
 

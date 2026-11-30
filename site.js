@@ -20,7 +20,14 @@
       freeHeading: 'Free for now',
       freeText: 'Free for now, and feedback is welcome. We want to make these apps as good as they can be before we sell them.',
       contactHeading: 'Contact',
-      contactText: 'Send feedback or questions to',
+      contactText: 'Send feedback or questions.',
+      formName: 'Name',
+      formEmail: 'Email',
+      formMessage: 'Message',
+      formSend: 'Send message',
+      formSending: 'Sending…',
+      formSent: 'Thank you! Your message was sent.',
+      formError: 'Something went wrong. Please try again.',
       footer: '© 2026 Eduardo de Farias Machado. All rights reserved.'
     },
     fr: {
@@ -43,7 +50,14 @@
       freeHeading: 'Gratuit pour l\'instant',
       freeText: 'Gratuit pour l\'instant, et vos commentaires sont les bienvenus. Nous voulons rendre ces applications les meilleures possible avant de les vendre.',
       contactHeading: 'Contact',
-      contactText: 'Envoyez vos commentaires ou vos questions à',
+      contactText: 'Envoyez vos commentaires ou vos questions.',
+      formName: 'Nom',
+      formEmail: 'Courriel',
+      formMessage: 'Message',
+      formSend: 'Envoyer le message',
+      formSending: 'Envoi en cours…',
+      formSent: 'Merci! Votre message a été envoyé.',
+      formError: 'Une erreur est survenue. Veuillez réessayer.',
       footer: '© 2026 Eduardo de Farias Machado. Tous droits réservés.'
     },
     pt: {
@@ -66,7 +80,14 @@
       freeHeading: 'Gratuito por enquanto',
       freeText: 'Gratuito por enquanto, e seu feedback é bem-vindo. Queremos tornar estes aplicativos o melhor possível antes de vendê-los.',
       contactHeading: 'Contato',
-      contactText: 'Envie seus comentários ou dúvidas para',
+      contactText: 'Envie seus comentários ou dúvidas.',
+      formName: 'Nome',
+      formEmail: 'E-mail',
+      formMessage: 'Mensagem',
+      formSend: 'Enviar mensagem',
+      formSending: 'Enviando…',
+      formSent: 'Obrigado! Sua mensagem foi enviada.',
+      formError: 'Algo deu errado. Tente novamente.',
       footer: '© 2026 Eduardo de Farias Machado. Todos os direitos reservados.'
     }
   };
@@ -119,5 +140,36 @@
     root.setAttribute('data-theme', next);
     try { localStorage.setItem('preludioSiteTheme', next); } catch (e) {}
     updateThemeButton(STRINGS[currentLang]);
+  });
+
+  var form = document.getElementById('contact-form');
+  var formStatus = document.getElementById('form-status');
+  var submitButton = document.getElementById('contact-submit');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var s = STRINGS[currentLang];
+    submitButton.disabled = true;
+    submitButton.textContent = s.formSending;
+    formStatus.textContent = '';
+    fetch(form.action, {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: new FormData(form)
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data.success) {
+          form.reset();
+          formStatus.textContent = s.formSent;
+        } else {
+          formStatus.textContent = s.formError;
+        }
+      })
+      .catch(function () { formStatus.textContent = s.formError; })
+      .then(function () {
+        submitButton.disabled = false;
+        submitButton.textContent = s.formSend;
+      });
   });
 })();

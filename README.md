@@ -8,4 +8,4 @@ The page is plain HTML, CSS and JavaScript with no build step. It is served by G
 
 Languages: English, Canadian French (fr-CA), and Brazilian Portuguese (pt-BR). Copy lives in `site.js`.
 
-Contact: farias@ik.me
+Contact: use the form on the site (submissions are sent by Web3Forms).
