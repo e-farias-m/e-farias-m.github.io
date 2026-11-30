@@ -58,7 +58,7 @@
       heroLead: 'Primeiras notas, primeiros sons. Aplicativos amigáveis para aprender seu instrumento, uma nota de cada vez.',
       appsHeading: 'Nossos aplicativos',
       open: 'Abrir aplicativo',
-      bandDesc: 'Primeiras notas no seu instrumento de banda: digitações, notas e primeiros sons. Doze instrumentos, da trompete à caixa.',
+      bandDesc: 'Primeiras notas no seu instrumento de banda: digitações, notas e primeiros sons. Doze instrumentos, da trompete à caixa clara.',
       stringsDesc: 'Primeiras notas no violino, na viola e no violoncelo: digitações, treino auditivo e primeiros sons.',
       recorderDesc: 'Primeiras notas na flauta doce: flautas soprano, contralto, tenor e baixo, com digitações e suas primeiras músicas.',
       ukuleleDesc: 'Primeiros acordes no ukulele: formas de acordes, digitações e suas primeiras músicas.',
