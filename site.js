@@ -46,7 +46,9 @@
       formSending: 'Sending…',
       formSent: 'Thank you! Your message was sent.',
       formError: 'Something went wrong. Please try again.',
-      footer: '© 2026 Eduardo de Farias Machado. All rights reserved.'
+      footer: '© 2026 Eduardo de Farias Machado. All rights reserved.',
+      supportNote: 'Free to use. Tips are voluntary and grant no extra rights.',
+      supportLink: 'Support Preludio (optional)'
     },
     fr: {
       title: 'Preludio · Apprendre votre instrument, une note à la fois',
@@ -94,7 +96,9 @@
       formSending: 'Envoi en cours…',
       formSent: 'Merci! Votre message a été envoyé.',
       formError: 'Une erreur est survenue. Veuillez réessayer.',
-      footer: '© 2026 Eduardo de Farias Machado. Tous droits réservés.'
+      footer: '© 2026 Eduardo de Farias Machado. Tous droits réservés.',
+      supportNote: 'Utilisation gratuite. Les dons sont volontaires et n\'accordent aucun droit supplémentaire.',
+      supportLink: 'Soutenir Preludio (facultatif)'
     },
     pt: {
       title: 'Preludio · Aprenda seu instrumento, uma nota de cada vez',
@@ -142,7 +146,9 @@
       formSending: 'Enviando…',
       formSent: 'Obrigado! Sua mensagem foi enviada.',
       formError: 'Algo deu errado. Tente novamente.',
-      footer: '© 2026 Eduardo de Farias Machado. Todos os direitos reservados.'
+      footer: '© 2026 Eduardo de Farias Machado. Todos os direitos reservados.',
+      supportNote: 'Uso gratuito. Doações são voluntárias e não concedem direitos adicionais.',
+      supportLink: 'Apoie o Preludio (opcional)'
     }
   };
 
